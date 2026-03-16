@@ -25,7 +25,6 @@ public:
   struct CTag {
     std::string m_Name;
     std::string m_Prefix;
-    bool        m_Used = false;
 
     using AttributePair = std::map<std::string, std::string>;
     AttributePair                      m_aAttributes;
